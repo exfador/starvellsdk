@@ -1,7 +1,6 @@
-Starvell Bot · исходники и документация
+# Starvell Bot · исходники и документация
 
-Актуальный проект находится в репозитории exfador/starvell_api.
-https://github.com/exfador/starvell_api
+**[Открыть Starvell Bot на GitHub](https://github.com/exfador/starvell_api)**
 
 В основном репозитории доступны Python-клиент, Telegram-бот для продавцов, плагины и инструкции для Windows, Linux и Docker.
 
