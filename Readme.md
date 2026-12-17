@@ -1,5 +1,3 @@
-![Starvell SDK](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-starvellsdk.png)
-
 # Где найти Starvell Bot
 
 [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-otkryt-osnovnoy-proekt-1144.svg" alt="Открыть основной проект" align="absmiddle">](https://github.com/exfador/starvell_api)
